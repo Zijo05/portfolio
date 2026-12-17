@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projekti | Zijad Mehić</title>
+    <link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+
+    <!-- Zaglavlje: logo i glavna navigacija (isto na svim stranicama) -->
+    <header>
+        <a href="index.html" class="logo">Zijad Mehić</a>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="projekti.html" class="aktivno">Projekti</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Glavni sadržaj stranice -->
+    <main>
+        <section class="uvod">
+            <h1>Projekti</h1>
+            <p>Ovdje su projekti na kojima sam radio od 2028. do danas, od meteorološke stanice na solarni pogon do malog satelita u orbiti. Svaki je počeo kao stvaran problem: kako izmjeriti nešto što je daleko, kako zaštititi uređaj do kojeg niko ne smije doći i kako razumjeti podatke kojih ima previše. Uz svaki projekat piše oblast i godina.</p>
+        </section>
+        <div class="galerija">
+            <article class="kartica">
+                <img src="media/meteo-stanica.jpg" alt="Meteorološka stanica sa kišomjerom i malim solarnim panelom na krovu zgrade">
+                <p class="oznaka">EMBEDDED</p>
+                <h2>Meteorološka stanica na solarni pogon</h2>
+                <p>Stanica mjeri temperaturu, vlagu, pritisak i padavine i svakih deset minuta šalje podatke bežično. Napaja je mali solarni panel, a mikrokontroler veći dio vremena spava, pa radi i kroz najtmurnije zime bez ikakvog održavanja.</p>
+                <p class="godina">2028.</p>
+            </article>
+            <article class="kartica kartica-istaknuta">
+                <video src="media/poplave.mp4" poster="media/poplave.jpg" title="Mjerenje nivoa vode sondom, video" controls>
+                    Vaš browser ne može prikazati video.
+                </video>
+                <p class="oznaka">EMBEDDED I PODACI</p>
+                <h2>Sistem ranog upozoravanja na poplave</h2>
+                <p>Mreža senzora na mostovima mjeri nivo rijeke i javlja koliko brzo raste. Kad voda krene naglo rasti, sistem upozori nadležne službe i stanovnike sat ili dva prije nego što se rijeka izlije.</p>
+                <p class="godina">2036.</p>
+            </article>
+            <article class="kartica">
+                <img src="media/pametni-prsten.jpg" alt="Crni pametni prsten sa senzorima na unutrašnjoj strani">
+                <p class="oznaka">HARDVER</p>
+                <h2>Pametni prsten za praćenje zdravlja</h2>
+                <p>Prsten prati puls, temperaturu i kvalitet sna, a baterija traje sedmicu. Najteži dio bio je smjestiti senzore, bateriju i antenu u nekoliko milimetara, tako da prsten i dalje bude udoban za nošenje.</p>
+                <p class="godina">2030.</p>
+            </article>
+            <article class="kartica">
+                <img src="media/pametna-brava.jpg" alt="Pametna brava na vratima i ruka sa telefonom na kojem je otvorena aplikacija za otključavanje">
+                <p class="oznaka">SIGURNOST</p>
+                <h2>Zaštićeni firmware za pametne brave</h2>
+                <p>Firmware za bravu koja se otključava telefonom. Svaka poruka između telefona i brave je šifrovana, a brava prihvata samo nadogradnje koje je potpisao proizvođač, pa je napadač ne može prevariti lažnim signalom ni lažnim softverom.</p>
+                <p class="godina">2031.</p>
+            </article>
+            <article class="kartica">
+                <img src="media/satelit.jpg" alt="Zemlja sa oblacima snimljena iz orbite, u uglu dio letjelice sa solarnim panelima">
+                <p class="oznaka">SVEMIR</p>
+                <h2>CubeSat, mali satelit</h2>
+                <p>Satelit veličine kocke od deset centimetara, napravljen sa studentima. Snima oblake iznad Balkana i šalje slike na zemaljsku stanicu, a svi dijelovi su morali izdržati hladnoću, zračenje i trešnju pri lansiranju.</p>
+                <p class="godina">2033.</p>
+            </article>
+            <article class="kartica">
+                <img src="media/grad-noc.jpg" alt="Sarajevo noću sa brda, osvijetljene ulice i zgrade u dolini">
+                <p class="oznaka">PODACI</p>
+                <h2>Analiza potrošnje struje u Sarajevu</h2>
+                <p>Analiza podataka sa hiljada pametnih brojila pokazuje kada i gdje grad troši najviše struje. Rezultati su pomogli da se javna rasvjeta i grijanje škola podese tako da se potrošnja smanji za petinu.</p>
+                <p class="godina">2034.</p>
+            </article>
+        </div>
+    </main>
+
+    <!-- Podnožje: linkovi, autorska prava i izvor fotografija (isto na svim stranicama) -->
+    <footer>
+        <ul>
+            <li><a href="https://github.com" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+        <p>© 2036 Zijad Mehić</p>
+        <p>Fotografije: 
+            <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a> i 
+            <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a>
+        </p>
+    </footer>
+
+</body>
+</html>

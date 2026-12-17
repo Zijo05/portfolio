@@ -1,0 +1,5 @@
+Blog prikazan kao vremenska linija: objave stoje na okomitoj liniji, a svaka ima zlatnu tačku u visini svog datuma (border-left, ::before, position relative/absolute).
+Svijetla tema: ako korisnik u sistemu ima svijetli način, stranica postaje svijetla (@media prefers-color-scheme: light mijenja samo varijable boja u :root).
+Video projekta: istaknuta kartica sistema za poplave umjesto slike ima video sa kontrolama, a dok se ne pokrene vidi se slika projekta (video controls poster).
+Zaglavlje sa menijem ostaje na vrhu ekrana dok se skrola, na ekranima širim od 700 px (position: sticky, top, z-index).
+Dugme "Preuzmi CV" na početnoj stranici otvara moj CV u PDF formatu (link na fajl u folderu media/cv/).

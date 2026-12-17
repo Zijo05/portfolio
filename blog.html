@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Zijad Mehić</title>
+    <link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+
+    <!-- Zaglavlje: logo i glavna navigacija (isto na svim stranicama) -->
+    <header>
+        <a href="index.html" class="logo">Zijad Mehić</a>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="projekti.html">Projekti</a></li>
+                <li><a href="blog.html" class="aktivno">Blog</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Glavni sadržaj stranice -->
+    <main>
+        <section class="uvod">
+            <h1>Blog</h1>
+            <p>Ovdje pišem o onome što naučim na poslu: o uređajima, napadima na njih i podacima koje skupljaju. Ponekad i o tome kako sam do svega toga došao.</p>
+        </section>
+        <div class="objave">
+            <article>
+                <p class="datum">5. 11. 2036.</p>
+                <h2>Šta bih danas rekao sebi sa treće godine fakulteta</h2>
+                <p>Prije deset godina sjedio sam na predavanjima iz web programiranja i pitao se hoće li mi išta od toga ikad trebati. Danas svaki uređaj koji napravimo ima web stranicu za podešavanje, a najviše sigurnosnih propusta nalazimo baš tamo. Ništa od onoga što učiš nije uzalud, samo još ne znaš gdje će ti trebati.</p>
+                <p>Drugi savjet: pravi stvari, makar bile male. Moj prvi uređaj bio je termometar koji je slao temperaturu sobe na telefon i pokvario se nakon dvije sedmice. Iz te dvije sedmice naučio sam više nego iz cijelog semestra, jer sam morao sam otkriti zašto ne radi.</p>
+                <p>I treći: pitaj. Studenti kojima sam danas mentor najčešće mjesecima ćute o problemu koji se riješi za deset minuta razgovora. Niko ne očekuje da sve znaš, ali svi očekuju da pitaš.</p>
+            </article>
+            <article>
+                <p class="datum">20. 9. 2036.</p>
+                <h2>Zašto podaci sa senzora lažu i kako ih očistiti</h2>
+                <p>Senzor nivoa vode na mostu prošle sedmice je javio da je rijeka za jednu noć porasla tri metra. Nije, na senzor je sletjela ptica. Takve greške su svakodnevne: senzori se pregrijavaju na suncu, baterije slabe, a bežični signal se izgubi baš kad je najpotrebniji.</p>
+                <p>Zato nijedno mjerenje ne prihvatamo samo za sebe. Poredimo ga sa prethodnim mjerenjima i sa susjednim senzorima, a vrijednosti koje su fizički nemoguće odbacujemo prije nego što dođu do grafikona. Rijeka ne može porasti tri metra za minutu, pa sistem takav skok označi kao grešku, a ne kao poplavu.</p>
+                <p>Najvažnije pravilo koje sam naučio: lažna uzbuna je skoro jednako opasna kao propuštena poplava. Kad ljudi tri puta dobiju upozorenje bez razloga, četvrti put ga više ne shvataju ozbiljno.</p>
+            </article>
+            <article>
+                <p class="datum">2. 6. 2036.</p>
+                <h2>Kako smo hakovali vlastiti uređaj prije nego što su to uradili drugi</h2>
+                <p>Prije nego što je pametna brava izašla na tržište, cijeli tim je dvije sedmice imao samo jedan zadatak: otključati je bez telefona i bez ključa. Neko je pokušavao presresti bežični signal, neko je otvarao kućište i spajao se direktno na čip, a neko je slao hiljade pogrešnih poruka da vidi hoće li se brava zbuniti.</p>
+                <p>Našli smo tri propusta. Najozbiljniji je bio da je brava prihvatala staru, snimljenu poruku za otključavanje ako bi je napadač poslao ponovo. Popravka je bila mala: svaka poruka sada ima broj koji se može iskoristiti samo jednom.</p>
+                <p>Napadati vlastiti uređaj nije znak nepovjerenja prema timu. To je jedini način da propuste nađemo mi, u kancelariji, a ne neko drugi, na nečijim vratima.</p>
+            </article>
+            <article>
+                <p class="datum">14. 3. 2036.</p>
+                <h2>Od prvog Arduina na fakultetu do satelita u orbiti</h2>
+                <p>Prvi mikrokontroler kupio sam na drugoj godini fakulteta, za par maraka, i proveo vikend pokušavajući natjerati jednu diodu da trepće. Deset godina kasnije, mali satelit koji smo napravili sa studentima kruži oko Zemlje i šalje slike oblaka iznad Balkana.</p>
+                <p>Između te diode i satelita nije bilo nikakvog velikog skoka, samo mnogo malih projekata: meteorološka stanica na krovu fakulteta, pa senzori za rijeke, pa prvi posao u timu koji pravi uređaje za gradove. Svaki projekat je bio malo teži od prethodnog i svaki je koristio nešto što sam naučio na prošlom.</p>
+                <p>Satelit je bio najteži od svih, jer u svemiru nema popravki. Sve što pošalješ gore mora raditi od prvog dana, na hladnoći, u zračenju i bez ikoga da ga restartuje.</p>
+            </article>
+        </div>
+    </main>
+
+    <!-- Podnožje: linkovi, autorska prava i izvor fotografija (isto na svim stranicama) -->
+    <footer>
+        <ul>
+            <li><a href="https://github.com" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+        <p>© 2036 Zijad Mehić</p>
+        <p>Fotografije: 
+            <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a> i 
+            <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a>
+        </p>
+    </footer>
+
+</body>
+</html>

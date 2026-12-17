@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | Zijad Mehić</title>
+    <link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+
+    <!-- Zaglavlje: logo i glavna navigacija (isto na svim stranicama) -->
+    <header>
+        <a href="index.html" class="logo">Zijad Mehić</a>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="projekti.html">Projekti</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="kontakt.html" class="aktivno">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Glavni sadržaj stranice -->
+    <main>
+        <section class="uvod">
+            <h1>Kontakt</h1>
+            <p>Radim na projektima koji spajaju hardver, sigurnost i podatke. <br> Ako imate ideju, pišite - odgovaram u roku od par dana.</p>
+        </section>
+        <div class="forma-mapa">
+            <form action="#" method="post" class="forma">
+                <fieldset>
+                    <legend>O VAMA</legend>
+
+                    <label for="ime-prezime">Ime i prezime <span class="obavezno-polje">*</span></label>
+                    <input type="text" id="ime-prezime" name="ime-prezime" required>
+
+                    <label for="email">E-mail <span class="obavezno-polje">*</span></label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="firma-org">Firma / organizacija</label>
+                    <input type="text" id="firma-org" name="firma-org">
+                </fieldset>
+                <fieldset>
+                    <legend>PORUKA</legend>
+
+                    <label for="vrsta-saradnje">Vrsta saradnje <span class="obavezno-polje">*</span></label>
+                    <select id="vrsta-saradnje" name="vrsta-saradnje" required>
+                        <option value="">Odaberite...</option>
+                        <option>Projekat</option>
+                        <option>Predavanje</option>
+                        <option>Mentorstvo</option>
+                        <option>Ostalo</option>
+                    </select>
+
+                    <label for="budzet">Okvirni budžet (KM)</label>
+                    <input type="number" id="budzet" name="budzet" min="0">
+
+                    <label for="datum-pocetka">Željeni datum početka</label>
+                    <input type="date" id="datum-pocetka" name="datum-pocetka">
+
+                    <label for="poruka">Poruka <span class="obavezno-polje">*</span></label>
+                    <textarea id="poruka" name="poruka" rows="5" required></textarea>
+                </fieldset>
+
+                <button type="submit">Pošalji</button>
+            </form>
+
+            <!-- Mapa lokacije (OpenStreetMap, ugrađena preko iframe) -->
+            <iframe class="mapa" title="Mapa Sarajeva sa oznakom moje lokacije" src="https://www.openstreetmap.org/export/embed?bbox=18.301398754119877%2C43.82565703335209%2C18.31706285476685%2C43.832839619138&amp;layer=mapnik&amp;marker=43.82924843428785%2C18.30923080444336"></iframe>
+        </div>
+    </main>
+
+    <!-- Podnožje: linkovi, autorska prava i izvor fotografija (isto na svim stranicama) -->
+    <footer>
+        <ul>
+            <li><a href="https://github.com" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+        <p>© 2036 Zijad Mehić</p>
+        <p>Fotografije: 
+            <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a> i 
+            <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a>
+        </p>
+    </footer>
+
+</body>
+</html>
