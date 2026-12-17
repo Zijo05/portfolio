@@ -1,0 +1,484 @@
+/* ==========================================================
+   stil.css – jedini CSS fajl za cijeli portfolio
+   ========================================================== */
+
+
+/* ---------- 1. OSNOVA ---------- */
+
+/* Padding i rub ulaze u zadatu širinu elementa */
+* {
+    box-sizing: border-box;
+}
+
+
+/* ---------- 2. BOJE (varijable) ---------- */
+
+/* Tamna tema – podrazumijevana */
+
+:root {
+    --boja-pozadina: #0F172A;       /* pozadina stranice */
+    --boja-povrsina: #1E293B;       /* kartice, zaglavlje, podnožje */
+    --boja-ivica: #334155;          /* tanke ivice i linije */
+    --boja-akcent: #00D2B8;         /* linkovi, dugmad, aktivna stranica */
+    --boja-oznaka: #E5A93C;         /* oznake na karticama */
+    --boja-tekst: #E2E8F0;          /* glavni tekst */
+    --boja-tekst-blijedi: #94A3B8;  /* datumi, opisi */
+    --boja-fokus: #FACC15;          /* okvir fokusa */
+}
+
+/* Svijetla tema – kad je korisnik izabere u sistemu (prepisuje iste varijable) */
+@media (prefers-color-scheme: light) {
+    :root {
+    --boja-pozadina: #F8FAFC;       /* pozadina stranice */
+    --boja-povrsina: #FFFFFF;       /* kartice, zaglavlje, podnožje */
+    --boja-ivica: #CBD5E1;          /* tanke ivice i linije */
+    --boja-akcent: #0F766E;         /* linkovi, dugmad, aktivna stranica */
+    --boja-oznaka: #B45309;         /* oznake na karticama */
+    --boja-tekst: #0F172A;          /* glavni tekst */
+    --boja-tekst-blijedi: #475569;  /* datumi, opisi */
+    --boja-fokus: #CA8A04;          /* okvir fokusa */
+    }
+}
+
+/* ---------- 3. TIPOGRAFIJA I POZADINA ---------- */
+
+/* Osnovna tipografija i boje; svi elementi ih nasljeđuju */
+body {
+    margin: 0;
+    background: var(--boja-pozadina);
+    color: var(--boja-tekst);
+    font-family: system-ui, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+
+/* ---------- 4. LINKOVI ---------- */
+
+/* Svi linkovi u boji akcenta */
+a {
+    color: var(--boja-akcent);
+}
+
+/* Miš iznad linka */
+a:hover {
+    color: var(--boja-tekst);
+}
+
+/* Link izabran tastaturom (Tab) – okvir mora biti jasno vidljiv */
+a:focus {
+    outline: 3px solid var(--boja-fokus);
+    outline-offset: 2px;
+}
+
+
+/* ---------- 5. ZAGLAVLJE I NAVIGACIJA ---------- */
+
+/* Traka: ime lijevo, meni desno; na uskom ekranu meni pređe u novi red */
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1.5rem;
+    background: var(--boja-povrsina);
+    border-bottom: 1px solid var(--boja-ivica);
+}
+
+/* Na širem ekranu zaglavlje ostaje na vrhu pri skrolanju */
+@media (min-width: 700px) {
+    header {
+        position: sticky;
+        top: 0;
+        z-index: 1;
+    }
+}
+
+/* Ime u zaglavlju */
+.logo {
+    font-size: 1.25rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Lista linkova u redu, bez tačkica i bez podrazumijevanih razmaka */
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Svaki link je dovoljno visok za prst (najmanje 44 px) */
+nav a {
+    display: block;
+    min-height: 44px;
+    padding: 0.625rem 0.75rem;
+    text-decoration: none;
+}
+
+/* Stranica na kojoj se trenutno nalazimo */
+.aktivno {
+    color: var(--boja-tekst);
+    border-bottom: 3px solid var(--boja-akcent);
+}
+
+
+/* ---------- 6. OKVIR STRANICE ---------- */
+
+/* Tri reda: zaglavlje, sadržaj, podnožje – podnožje ostaje na dnu i kad je sadržaja malo */
+body {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+}
+
+/* Glavni sadržaj: ograničena širina, centriran */
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;     /* gore/dole 0, lijevo/desno auto */
+    min-width: 0;       /* stavka grida ne raste za sadržajem (npr. razvučena poruka) */
+}
+
+
+/* ---------- 7. O MENI I BRZE ČINJENICE ---------- */
+
+/* Na širem ekranu "O meni" i bočna kartica jedno pored drugog */
+@media (min-width: 700px) {
+    .o-meni-omotac {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 2rem;
+    }
+    .o-meni p {
+        text-align: justify;
+    }
+}
+
+/* Bočna kartica sa činjenicama */
+.brze-cinjenice {
+    border: 1px solid var(--boja-ivica);
+    border-radius: 2rem;
+    background: var(--boja-povrsina);
+    padding: 1.5rem;
+}
+
+/* Natpis: podebljan, ali tiši od podatka */
+.brze-cinjenice dt {
+    font-weight: bold;
+    color: var(--boja-tekst-blijedi);
+    margin-top: 1rem;
+}
+
+/* Bez uvlačenja koje dodaje browser */
+.brze-cinjenice dd {
+    margin-left: 0;
+}
+
+/* Bez dodatnog razmaka koje naslov dodaje iznad i lista ispod */
+.brze-cinjenice h2 {
+    margin-top: 0;
+}
+
+.brze-cinjenice dl {
+    margin-bottom: 0;
+}
+
+
+/* ---------- 8. PODNOŽJE ---------- */
+
+/* Stavke podnožja u redu, centrirane; na uskom ekranu se prelamaju */
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: center;
+    text-align: center;
+    background: var(--boja-povrsina);
+    border-top: 1px solid var(--boja-ivica);
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+/* Linkovi podnožja bez tačkica i uvlačenja liste */
+footer ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Sporedni tekst podnožja */
+footer p {
+    color: var(--boja-tekst-blijedi);
+    margin: 0;
+}
+
+/* Tačka ispred svakog linka u podnožju */
+footer li::before {
+    content: "·";
+    color: var(--boja-tekst-blijedi);
+    margin-right: 0.5rem;
+}
+
+/* Prvi link nema tačku ispred sebe */
+footer li:first-of-type::before {
+    content: none;
+}
+
+/* Na širokom ekranu sve je u jednom redu, pa i pasusi dobiju tačku */
+@media (min-width: 700px) {
+    footer p::before {
+        content: "·";
+        color: var(--boja-tekst-blijedi);
+        margin-right: 0.5rem;
+    }
+}
+
+
+/* ---------- 9. TABELA VJEŠTINA ---------- */
+
+/* Tabela preko cijele širine, ivice ćelija spojene */
+.vjestine table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Ćelije: lijevo poravnanje, mali razmak na telefonu */
+.vjestine th {
+    text-align: left;
+    padding: 0.25rem;
+}
+
+/* Naslovi kolona u boji akcenta */
+.vjestine thead th {
+    color: var(--boja-akcent);
+}
+
+.vjestine td {
+    padding: 0.25rem;
+}
+
+/* Na širem ekranu veći razmak u ćelijama */
+@media (min-width: 700px) {
+    .vjestine th,
+    .vjestine td {
+        padding: 0.5rem 0.75rem;
+    }
+}
+
+/* Naslov tabele */
+.vjestine caption {
+    color: var(--boja-tekst-blijedi);
+    font-weight: bold;
+}
+
+/* Pruge: svaki drugi red sa podacima na površini */
+.vjestine tbody tr:nth-child(even) {
+    background: var(--boja-povrsina);
+}
+
+
+/* ---------- 10. DUGMAD U "O MENI" (PROJEKTI, CV) ---------- */
+
+/* Link koji izgleda kao dugme; visina iz padding-a (najmanje 44 px) */
+.o-meni .dugme {
+    display: inline-block;
+    border: 1px solid var(--boja-ivica);
+    padding: 0.75rem 1rem;
+    margin: 0.5rem 1rem 1rem 0;
+    border-radius: 1rem;
+    background: var(--boja-povrsina);
+    text-decoration: none;
+}
+
+
+/* ---------- 11. GALERIJA PROJEKATA ---------- */
+
+/* Grid koji sam bira broj kolona prema širini ekrana */
+.galerija {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+    gap: 1rem;
+}
+
+/* Istaknuta kartica (trenutni projekat): zlatna ivica; dvije klase su jače od jedne */
+.kartica.kartica-istaknuta {
+    border-color: var(--boja-oznaka);
+}
+
+/* Kartica projekta */
+.kartica {
+    border: 1px solid var(--boja-ivica);
+    border-radius: 2rem;
+    background: var(--boja-povrsina);
+    padding: 1.5rem;
+}
+
+/* Slika i video iste veličine i oblika u svakoj kartici */
+.kartica img,
+.kartica video {
+    width: 100%;
+    border-radius: 0.75rem;
+    aspect-ratio: 3/2;
+    object-fit: cover;
+}
+
+/* Oblast projekta */
+.oznaka {
+    color: var(--boja-oznaka);
+    font-size: 0.875rem;
+}
+
+/* Godina projekta */
+.godina {
+    color: var(--boja-tekst-blijedi);
+    font-size: 0.875rem;
+}
+
+
+/* ---------- 12. BLOG (VREMENSKA LINIJA) ---------- */
+
+/* Okomita linija lijevo od objava */
+.objave {
+    border-left: 2px solid var(--boja-ivica);
+}
+
+/* Objava: uža kolona teksta, sidro za tačku na liniji */
+.objave article {
+    max-width: 45rem;
+    padding: 1rem;
+    position: relative;
+}
+
+/* Na širem ekranu pasusi poravnati u blok */
+@media (min-width: 700px) {
+    .objave article p {
+        text-align: justify;
+    }
+}
+
+/* Tačka na liniji u visini datuma objave */
+.objave article::before {
+    position: absolute;
+    left: -0.5625rem;
+    top: 2.3rem;
+    background: var(--boja-oznaka);
+    content: "";
+    width: 1rem;
+    height: 1rem;
+    border-radius: 100%;
+}
+
+/* Datum objave */
+.datum {
+    color: var(--boja-tekst-blijedi);
+}
+
+
+/* ---------- 13. KONTAKT FORMA I MAPA ---------- */
+
+/* Mapa široka koliko njen prostor, kvadratnog oblika */
+.mapa {
+    width: 100%;
+    aspect-ratio: 1/1;
+    border: 1px solid var(--boja-ivica);
+}
+
+/* Zvjezdica uz obavezna polja */
+.obavezno-polje {
+    color: var(--boja-oznaka);
+}
+
+/* Stavka grida ne raste za sadržajem */
+.forma {
+    min-width: 0;
+}
+
+/* Natpis iznad polja, svaki element u svom redu */
+.forma label,
+.forma input,
+.forma select,
+.forma textarea {
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+/* Izgled polja; elementi forme ne nasljeđuju font, pa se zadaje */
+.forma input,
+.forma select,
+.forma textarea {
+    margin-bottom: 1rem;
+    width: 12rem;
+    font-family: system-ui, sans-serif;
+    font-size: 1rem;
+    border: 1px solid var(--boja-ivica);
+    border-radius: 0.4rem;
+    background: var(--boja-povrsina);
+    color: var(--boja-tekst);
+}
+
+/* Dugme za slanje, isti izgled kao dugmad na početnoj */
+.forma button {
+    display: inline-block;
+    border: 1px solid var(--boja-ivica);
+    padding: 0.75rem 1rem;
+    margin-top: 0.5rem;
+    border-radius: 1rem;
+    width: 7rem;
+    color: var(--boja-akcent);
+    background: var(--boja-povrsina);
+    font-family: system-ui, sans-serif;
+    font-size: 1rem;
+}
+
+/* Miš iznad dugmeta */
+.forma button:hover {
+    color: var(--boja-tekst);
+}
+
+/* Fokus (Tab) na dugmetu i poljima – isti okvir kao kod linkova */
+.forma button:focus,
+.forma input:focus,
+.forma select:focus,
+.forma textarea:focus {
+    outline: 3px solid var(--boja-fokus);
+    outline-offset: 2px;
+}
+
+/* Miš iznad polja */
+.forma input:hover,
+.forma select:hover,
+.forma textarea:hover {
+    border: 1px solid var(--boja-akcent);
+}
+
+/* Grupa polja kao kartica; ne raste za sadržajem */
+.forma fieldset {
+    padding: 1.5rem;
+    border: 1px solid var(--boja-ivica);
+    border-radius: 1rem;
+    min-width: 0;
+}
+
+/* Poruka preko cijele grupe; razvlačenjem ne može preći ivicu */
+.forma textarea {
+    width: 100%;
+    max-width: 100%;
+}
+
+/* Na širem ekranu forma i mapa jedno pored drugog */
+@media (min-width: 700px) {
+    .forma-mapa {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 5rem;
+    }
+}
